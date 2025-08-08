@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+Pillow
+torch
+torchvision
+folium
+geopy
+openai
+firebase-admin
+requests
